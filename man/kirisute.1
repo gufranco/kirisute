@@ -123,10 +123,8 @@ the original byte for byte, which needs free space as large as the image while
 the check runs; otherwise it is deleted. An existing copy is never overwritten,
 and a file that is not a PSP disc image is not compressed. The defaults give the
 same bytes as a CSO v2 that boots on ARK-4 and ARK-5: 8 KiB blocks, zlib, 7-zip
-deflate, LZ4 and brute-force LZ4, with LZ4 only where it is smaller. DAX is not
-written,
-because maxcso's DAX blocks lack the zlib header ARK expects, and JSO is not
-written, because no open JSO writer exists. It takes
+deflate, LZ4 and brute-force LZ4, with LZ4 only where it is smaller. DAX and JSO
+are not written. It takes
 .BR \-\-dry\-run ,
 .BR \-\-recursive ,
 .B \-\-json

@@ -212,7 +212,7 @@ Dry run: 1 ROM would be compressed. Nothing was changed.
 
 - コピーの名前は `game.cso` か `game.zso` で、ARK が一覧に出す拡張子です。CSO v2 も `.cso` です。`.cso2` という名前は本体に表示されません。
 - コピーは元のファイルにバイト単位で戻ると確かめてから残します。確認の間はイメージと同じ大きさの空き容量が要ります。既存のコピーは上書きしません。
-- DAX と JSO は書きません。maxcso の DAX のブロックには ARK が想定する zlib ヘッダーがなく、オープンソースの JSO ライターは存在しません。JSO の速い読み込みは ZSO で得られます。
+- DAX と JSO は書きません。JSO の速い読み込みは ZSO で得られます。
 - 既定の設定は `maxcso --format=cso2 --block=8192 --use-zlib --use-7zdeflate --use-lz4 --use-lz4brute` と同じバイト列を書き、そのコピーは ARK-4 と ARK-5 で起動します。大きい `--lz4-cost`、`--best`、CSO v1、ZSO は ARK のリーダーが読める形式ですが、まだ本体では試していません。
 - 詰め物を消したいときは先に切り詰めてください。圧縮でもゼロの並びはほとんど場所を取りません。
 

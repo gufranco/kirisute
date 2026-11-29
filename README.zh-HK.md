@@ -212,7 +212,7 @@ Dry run: 1 ROM would be compressed. Nothing was changed.
 
 - 副本命名為 `game.cso` 或 `game.zso`，即 ARK 會列出的副檔名。CSO v2 檔案亦是 `.cso`；`.cso2` 的名稱不會在主機上顯示。
 - 副本只有在逐位元組解壓回原檔後才會保留，檢查期間需要與映像同樣大小的可用空間。已有的副本絕不會被覆蓋。
-- 不寫出 DAX 和 JSO。maxcso 的 DAX 區塊缺少 ARK 預期的 zlib 標頭，而開源的 JSO 寫入工具並不存在。ZSO 能提供 JSO 的快速讀取。
+- 不寫出 DAX 和 JSO。ZSO 能提供 JSO 的快速讀取。
 - 預設設定寫出的位元組與 `maxcso --format=cso2 --block=8192 --use-zlib --use-7zdeflate --use-lz4 --use-lz4brute` 完全相同，其副本能在 ARK-4 和 ARK-5 上開機。較大的 `--lz4-cost`、`--best`、CSO v1 和 ZSO 是 ARK 讀取器能解碼的格式，但仍未在主機上試過。
 - 想去掉填充資料便先剪裁；壓縮本身亦幾乎不為連續的零佔空間。
 

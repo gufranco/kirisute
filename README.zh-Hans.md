@@ -212,7 +212,7 @@ Dry run: 1 ROM would be compressed. Nothing was changed.
 
 - 副本命名为 `game.cso` 或 `game.zso`，即 ARK 会列出的扩展名。CSO v2 文件也是 `.cso`；`.cso2` 的名字不会在主机上显示。
 - 副本只有在逐字节解压回原文件后才会保留，检查期间需要与镜像同样大小的可用空间。已有的副本绝不会被覆盖。
-- 不写出 DAX 和 JSO。maxcso 的 DAX 块缺少 ARK 预期的 zlib 头，而开源的 JSO 写入工具并不存在。ZSO 能提供 JSO 的快速读取。
+- 不写出 DAX 和 JSO。ZSO 能提供 JSO 的快速读取。
 - 默认设置写出的字节与 `maxcso --format=cso2 --block=8192 --use-zlib --use-7zdeflate --use-lz4 --use-lz4brute` 完全相同，其副本能在 ARK-4 和 ARK-5 上启动。更大的 `--lz4-cost`、`--best`、CSO v1 和 ZSO 是 ARK 读取器能解码的格式，但尚未在主机上试过。
 - 想去掉填充就先裁剪；压缩本身也几乎不为连续的零占空间。
 

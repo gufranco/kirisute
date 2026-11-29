@@ -212,7 +212,7 @@ Dry run: 1 ROM would be compressed. Nothing was changed.
 
 - A copy is named `game.cso` or `game.zso`, the extensions ARK lists. A CSO v2 file is a `.cso` too; a `.cso2` name never shows on the console.
 - A copy is kept only after it decompresses back to the original byte for byte, which needs free space as large as the image while the check runs. An existing copy is never overwritten.
-- DAX and JSO are not written. maxcso's DAX blocks lack the zlib header ARK expects, and no open-source JSO writer exists. ZSO covers JSO's fast reads.
+- DAX and JSO are not written. ZSO covers JSO's fast reads.
 - The defaults write the same bytes as `maxcso --format=cso2 --block=8192 --use-zlib --use-7zdeflate --use-lz4 --use-lz4brute`, whose copies boot on ARK-4 and ARK-5. A higher `--lz4-cost`, `--best`, CSO v1 and ZSO are formats the ARK reader decodes, but they have not been tried on a console yet.
 - Trim an image first if you want its padding gone; compression already stores runs of zeros in almost no space.
 

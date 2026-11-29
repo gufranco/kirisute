@@ -80,8 +80,7 @@ notes:
   PSP disc image; its defaults give the same bytes as a CSO v2 that boots on
   ARK-4 and ARK-5. It keeps a copy only after it decompresses back to the
   original, which needs free space as large as the image for a moment. DAX
-  and JSO are not written: maxcso's DAX lacks the zlib headers ARK expects,
-  and no open JSO writer exists. -- ends the options, and a file named help,
+  and JSO are not written. -- ends the options, and a file named help,
   doctor, version, rename or compress is trimmed by giving its path, such as
   ./help.
 
