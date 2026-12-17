@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.1](https://github.com/gufranco/kirisute/compare/v2.0.0...v2.0.1) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([37587c9](https://github.com/gufranco/kirisute/commit/37587c9c48099832d04059bf9c33e7f6633e598f))
+
 # [2.0.0](https://github.com/gufranco/kirisute/compare/v1.2.1...v2.0.0) (2026-11-11)
 
 

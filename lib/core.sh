@@ -3,7 +3,7 @@
 # shellcheck source=SCRIPTDIR/state.sh
 . "${KS_LIB:?}/state.sh"
 
-KIRISUTE_VERSION="2.0.0"
+KIRISUTE_VERSION="2.0.1"
 
 ks_version() {
   printf '%s %s\n' "${KS_PROG}" "${KIRISUTE_VERSION}"
