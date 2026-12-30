@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.2](https://github.com/gufranco/kirisute/compare/v2.0.1...v2.0.2) (2026-12-30)
+
+### Bug Fixes
+
+* **coverage:** track quotes in long awk blocks ([#22](https://github.com/gufranco/kirisute/issues/22)) ([e99bd0e](https://github.com/gufranco/kirisute/commit/e99bd0ea3c6698582b00d061a1f781e6bb45c968))
+
 ## [2.0.1](https://github.com/gufranco/kirisute/compare/v2.0.0...v2.0.1) (2026-12-17)
 
 ### Bug Fixes
